@@ -35,7 +35,7 @@ ViewModel() {
                 maxTemperature = response.daily.temperature_2m_max
                 listMaxTemperature = response.daily.temperature_2m_max
             } catch (e: Exception) {
-//
+
             }
         }
     }
@@ -46,7 +46,7 @@ ViewModel() {
                 val response = repository.getTemperature()
                 minTemperature = response.daily.temperature_2m_min
             } catch (e: Exception) {
-//
+
             }
         }
     }

@@ -27,7 +27,6 @@ class HumidityViewModel @Inject constructor(private val repository: HumidityRepo
                 val response = repository.getTemperature()
                 currentWeather = response.current.relative_humidity_2m
             } catch (e: Exception) {
-                // Handle error
             }
         }
     }

@@ -62,6 +62,8 @@ dependencies {
     implementation(libs.androidx.ui.tooling.preview)
     implementation(libs.androidx.material3)
 
+    implementation ("com.squareup.retrofit2:converter-simplexml:2.9.0")
+
 
 
     implementation(libs.retrofit)

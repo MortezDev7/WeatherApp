@@ -14,6 +14,7 @@ import javax.inject.Inject
 class TemperatureViewModel @Inject constructor(private val repository: TemperatureRepository) :
     ViewModel() {
 
+
     var temperature by mutableStateOf<Double?>(null)
         private set
 
