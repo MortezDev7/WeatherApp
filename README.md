@@ -1,49 +1,36 @@
 
-# Shoppy 🛍️
+# WeatherApp 🌤️
 
-### Android E-commerce Application
+### Android Weather Application | IoT Project
 
-Shoppy is an Android e-commerce application designed to provide users with a convenient online shopping experience.
+WeatherApp is an Android weather application developed as part of a larger IoT project.
 
-The project focuses on frontend development, featuring product browsing, product details, user authentication, and shopping cart functionality.
-
-Product data is retrieved from a test API and is used for development and demonstration purposes.
+The application retrieves weather information from an external API and provides a tablet-optimized user interface while remaining compatible with Android smartphones.
 
 ## ✨ Features
 
-- Product listing and browsing
-- Product details
-- Shopping cart management
-- User login and registration
-- API integration for retrieving product data
-- Modern and responsive user interface
+- Fetching current weather information
+- Retrieving weather data from an external API
+- Tablet-optimized user interface
+- Smartphone compatibility
+- Integration as a component of a larger IoT project
 
 ## 🛠 Tech Stack
 
 - **Language:** Kotlin
 - **UI Framework:** Jetpack Compose
-- **Architecture:** MVVM
 - **Networking:** Retrofit
 - **Asynchronous Programming:** Coroutines & Flow
-- **Dependency Injection:** Hilt
 
-## 🏗 Architecture
+## 🏗 Project Overview
 
-The application follows the MVVM architecture pattern to separate UI components from business logic and improve maintainability.
+WeatherApp was developed as a weather information component of a larger IoT project.
 
-## 🌐 API Integration
-
-Shoppy communicates with an external test API to retrieve product information.
-
-The API data is used for development and demonstration purposes and does not represent a production backend.
-
-## 📸 Screenshots
-
-Screenshots coming soon.
+The application focuses on responsive UI design for larger screens while maintaining compatibility with Android smartphones.
 
 ## 🚧 Development Status
 
-Developed as a frontend-focused Android project.
+Developed as part of an IoT project.
 
 ---
 
