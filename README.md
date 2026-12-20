@@ -1,35 +1,49 @@
 
-# WeatherApp 🌤️
+# Shoppy 🛍️
 
-### Desktop Weather Application | IoT Project
+### Android E-commerce Application
 
-WeatherApp is a desktop weather application developed as part of a larger IoT project.
+Shoppy is an Android e-commerce application designed to provide users with a convenient online shopping experience.
 
-It retrieves weather information from an external API and displays it through a desktop user interface.
+The project focuses on frontend development, featuring product browsing, product details, user authentication, and shopping cart functionality.
+
+Product data is retrieved from a test API and is used for development and demonstration purposes.
 
 ## ✨ Features
 
-- Fetching current weather information
-- Retrieving weather data from an external API
-- Displaying weather conditions through a desktop interface
-- Integration as a component of a larger IoT project
+- Product listing and browsing
+- Product details
+- Shopping cart management
+- User login and registration
+- API integration for retrieving product data
+- Modern and responsive user interface
 
 ## 🛠 Tech Stack
 
 - **Language:** Kotlin
-- **UI Framework:** Jetpack Compose for Desktop
+- **UI Framework:** Jetpack Compose
+- **Architecture:** MVVM
 - **Networking:** Retrofit
 - **Asynchronous Programming:** Coroutines & Flow
+- **Dependency Injection:** Hilt
 
-## 🏗 Project Overview
+## 🏗 Architecture
 
-WeatherApp was developed as a desktop component of a larger IoT project, providing weather information through an external data source.
+The application follows the MVVM architecture pattern to separate UI components from business logic and improve maintainability.
 
-The project demonstrates desktop application development, API integration, and asynchronous data handling.
+## 🌐 API Integration
+
+Shoppy communicates with an external test API to retrieve product information.
+
+The API data is used for development and demonstration purposes and does not represent a production backend.
+
+## 📸 Screenshots
+
+Screenshots coming soon.
 
 ## 🚧 Development Status
 
-Developed as part of an IoT project.
+Developed as a frontend-focused Android project.
 
 ---
 
