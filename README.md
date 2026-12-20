@@ -27,10 +27,6 @@ WeatherApp was developed as a desktop component of a larger IoT project, providi
 
 The project demonstrates desktop application development, API integration, and asynchronous data handling.
 
-## 📸 Screenshots
-
-Screenshots coming soon.
-
 ## 🚧 Development Status
 
 Developed as part of an IoT project.
